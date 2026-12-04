@@ -6,12 +6,18 @@
     <description>International IT and non-IT career discovery sourced from employer job boards. Listings are not guaranteed open; verify location, requirements and eligibility on the employer's official source.</description>
     <language>en</language>
     <atom:link href="https://roleglobe-jobs.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 07:22:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:56:47 GMT</lastBuildDate>
     <item>
       <title>Account Executive, Corporate — Airtable</title>
       <link>https://job-boards.greenhouse.io/airtable/jobs/7909563002</link>
       <guid isPermaLink="false">greenhouse:airtable:7909563002</guid>
       <description>Employer-board listing: Airtable | Location: London, United Kingdom | Country: United Kingdom | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
+      <title>Business Development Representative — Airtable</title>
+      <link>https://job-boards.greenhouse.io/airtable/jobs/8425211002</link>
+      <guid isPermaLink="false">greenhouse:airtable:8425211002</guid>
+      <description>Employer-board listing: Airtable | Location: Austin, TX | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
       <title>Customer Success Manager — Airtable</title>
@@ -24,6 +30,12 @@
       <link>https://job-boards.greenhouse.io/airtable/jobs/8937075002</link>
       <guid isPermaLink="false">greenhouse:airtable:8937075002</guid>
       <description>Employer-board listing: Airtable | Location: London-UK | Country: United Kingdom | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
+      <title>Junior Sales and Account Manager — Airtable</title>
+      <link>https://job-boards.greenhouse.io/airtable/jobs/8970447002</link>
+      <guid isPermaLink="false">greenhouse:airtable:8970447002</guid>
+      <description>Employer-board listing: Airtable | Location: Austin, TX | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
       <title>Renewals Associate — Airtable</title>
@@ -66,6 +78,12 @@
       <link>https://job-boards.greenhouse.io/anthropic/jobs/4461450008</link>
       <guid isPermaLink="false">greenhouse:anthropic:4461450008</guid>
       <description>Employer-board listing: Anthropic | Location: New York City, NY; San Francisco, CA | New York City, NY | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
+      <title>Account Executive, Beneficial Deployments — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5499991008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5499991008</guid>
+      <description>Employer-board listing: Anthropic | Location: London, UK | Country: United Kingdom | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
       <title>Account Executive, Nonprofit — Anthropic</title>
@@ -233,12 +251,6 @@
       <title>Applied AI Architect, Beneficial Deployments (Global &amp; Public Health) — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5471361008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5471361008</guid>
-      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Applied AI Architect, Beneficial Deployments (Life Sciences Community &amp; Enablement) — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5446657008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5446657008</guid>
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
@@ -644,12 +656,6 @@
       <description>Employer-board listing: Anthropic | Location: New York City, NY; San Francisco, CA; Seattle, WA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
-      <title>Communications Manager, Claude Developer Platform — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5462557008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5462557008</guid>
-      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Seattle, WA | Country: United States | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
       <title>Communications Manager, Safeguards — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5445577008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5445577008</guid>
@@ -890,22 +896,16 @@
       <description>Employer-board listing: Anthropic | Location: Remote-Friendly (Travel Required) | San Francisco, CA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
+      <title>Data Center Electrical Engineer — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5375371008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5375371008</guid>
+      <description>Employer-board listing: Anthropic | Location: London, UK | Country: United Kingdom | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
       <title>Data Center Electrical Engineer – Design — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5468392008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5468392008</guid>
       <description>Employer-board listing: Anthropic | Location: Remote-Friendly, United States | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Data Center Energy Lead — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5454474008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5454474008</guid>
-      <description>Employer-board listing: Anthropic | Location: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Data Center Engineer, Reliability &amp; Infrastructure Management – Compute Supply — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5440636008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5440636008</guid>
-      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
   </channel>
 </rss>
