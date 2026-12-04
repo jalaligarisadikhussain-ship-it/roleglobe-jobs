@@ -6,7 +6,7 @@
     <description>International IT and non-IT career discovery sourced from employer job boards. Listings are not guaranteed open; verify location, requirements and eligibility on the employer's official source.</description>
     <language>en</language>
     <atom:link href="https://roleglobe-jobs.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 07:56:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:52:06 GMT</lastBuildDate>
     <item>
       <title>Account Executive, Corporate — Airtable</title>
       <link>https://job-boards.greenhouse.io/airtable/jobs/7909563002</link>
@@ -320,6 +320,12 @@
       <description>Employer-board listing: Anthropic | Location: Paris, France | Country: France | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
+      <title>Applied AI Architect, Industries — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5502013008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5502013008</guid>
+      <description>Employer-board listing: Anthropic | Location: London, UK | Country: United Kingdom | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
       <title>Applied AI Architect, International Policy — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5473195008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5473195008</guid>
@@ -450,12 +456,6 @@
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5390754008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5390754008</guid>
       <description>Employer-board listing: Anthropic | Location: Paris, France | Country: France | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Applied AI Engineer, Enterprise — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5390795008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5390795008</guid>
-      <description>Employer-board listing: Anthropic | Location: Munich, Germany | Country: Germany | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
       <title>Applied AI Engineer, Public Sector — Anthropic</title>
