@@ -6,7 +6,7 @@
     <description>International IT and non-IT career discovery sourced from employer job boards. Listings are not guaranteed open; verify location, requirements and eligibility on the employer's official source.</description>
     <language>en</language>
     <atom:link href="https://roleglobe-jobs.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 20:52:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:47:04 GMT</lastBuildDate>
     <item>
       <title>Account Executive, Corporate — Airtable</title>
       <link>https://job-boards.greenhouse.io/airtable/jobs/7909563002</link>
@@ -108,6 +108,12 @@
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5471539008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5471539008</guid>
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
+      <title>Administrative Business Partner, Reinforcement Learning — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5503243008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5503243008</guid>
+      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
       <title>AI Infrastructure Operations, Demand Planning — Anthropic</title>
@@ -632,6 +638,12 @@
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Seattle, WA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
+      <title>Commercial Counsel, Procurement — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5499848008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5499848008</guid>
+      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
       <title>Commercial Counsel, Product Partnerships — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5494132008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5494132008</guid>
@@ -894,18 +906,6 @@
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5107890008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5107890008</guid>
       <description>Employer-board listing: Anthropic | Location: Remote-Friendly (Travel Required) | San Francisco, CA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Data Center Electrical Engineer — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5375371008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5375371008</guid>
-      <description>Employer-board listing: Anthropic | Location: London, UK | Country: United Kingdom | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Data Center Electrical Engineer – Design — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5468392008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5468392008</guid>
-      <description>Employer-board listing: Anthropic | Location: Remote-Friendly, United States | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
   </channel>
 </rss>
