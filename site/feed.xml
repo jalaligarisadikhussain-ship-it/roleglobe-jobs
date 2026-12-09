@@ -6,7 +6,7 @@
     <description>International IT and non-IT career discovery sourced from employer job boards. Listings are not guaranteed open; verify location, requirements and eligibility on the employer's official source.</description>
     <language>en</language>
     <atom:link href="https://roleglobe-jobs.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 18:27:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:23:57 GMT</lastBuildDate>
     <item>
       <title>Account Executive, Corporate — Airtable</title>
       <link>https://job-boards.greenhouse.io/airtable/jobs/7909563002</link>
@@ -518,12 +518,6 @@
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
-      <title>Audit, Security GRC — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5457137008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5457137008</guid>
-      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
       <title>Autonomous Systems Security Engineer — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5462972008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5462972008</guid>
@@ -726,6 +720,12 @@
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5486907008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5486907008</guid>
       <description>Employer-board listing: Anthropic | Location: Alberta, CAN | Remote-Friendly, Canada | Country: Canada | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
+      <title>Community Engagement Manager, Data Centres (United Kingdom) — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5504935008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5504935008</guid>
+      <description>Employer-board listing: Anthropic | Location: London, UK | Country: United Kingdom | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
       <title>Community Marketing Manager — Anthropic</title>
