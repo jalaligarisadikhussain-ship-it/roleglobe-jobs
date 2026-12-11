@@ -6,7 +6,7 @@
     <description>International IT and non-IT career discovery sourced from employer job boards. Listings are not guaranteed open; verify location, requirements and eligibility on the employer's official source.</description>
     <language>en</language>
     <atom:link href="https://roleglobe-jobs.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 22:45:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:07:49 GMT</lastBuildDate>
     <item>
       <title>Account Executive, Corporate — Airtable</title>
       <link>https://job-boards.greenhouse.io/airtable/jobs/7909563002</link>
@@ -101,7 +101,7 @@
       <title>Account Executive, Beneficial Deployments - India — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5505190008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5505190008</guid>
-      <description>Employer-board listing: Anthropic | Location: Bangalore, India; Delhi, India | Country: India | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+      <description>Employer-board listing: Anthropic | Location: Bangalore, India | Country: India | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
       <title>Account Executive, Nonprofit — Anthropic</title>
@@ -302,6 +302,12 @@
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
+      <title>Applied AI Architect, Cybersecurity — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5507935008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5507935008</guid>
+      <description>Employer-board listing: Anthropic | Location: Bangalore, India | Country: India | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
       <title>Applied AI Architect, Democratic Partnerships — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5473198008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5473198008</guid>
@@ -444,6 +450,18 @@
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5491480008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5491480008</guid>
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
+      <title>Applied AI Architect,Cybersecurity — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5507943008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5507943008</guid>
+      <description>Employer-board listing: Anthropic | Location: Singapore | Country: Singapore | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
+      <title>Applied AI Architect,Cybersecurity — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5507949008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5507949008</guid>
+      <description>Employer-board listing: Anthropic | Location: Sydney, Australia | Country: Australia | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
       <title>Applied AI Architects, Partner — Anthropic</title>
@@ -888,24 +906,6 @@
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5480623008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5480623008</guid>
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Credit &amp; AR Operations Lead — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5508071008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5508071008</guid>
-      <description>Employer-board listing: Anthropic | Location: New York City, NY; San Francisco, CA; Seattle, WA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Customer Marketing Lead, Startups Program — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5477150008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5477150008</guid>
-      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Customer Marketing Manager, Enterprise Tech — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5497271008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5497271008</guid>
-      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
   </channel>
 </rss>
