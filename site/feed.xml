@@ -6,7 +6,7 @@
     <description>International IT and non-IT career discovery sourced from employer job boards. Listings are not guaranteed open; verify location, requirements and eligibility on the employer's official source.</description>
     <language>en</language>
     <atom:link href="https://roleglobe-jobs.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 14:06:39 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:56:50 GMT</lastBuildDate>
     <item>
       <title>Account Executive, Corporate — Airtable</title>
       <link>https://job-boards.greenhouse.io/airtable/jobs/7909563002</link>
@@ -482,12 +482,6 @@
       <description>Employer-board listing: Anthropic | Location: London, UK | Country: United Kingdom | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
-      <title>Applied AI Engineer, Beneficial Deployments (Lab Automation) — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5440821008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5440821008</guid>
-      <description>Employer-board listing: Anthropic | Location: London, UK | Country: United Kingdom | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
       <title>Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design) — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5437172008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5437172008</guid>
@@ -906,6 +900,12 @@
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5480623008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5480623008</guid>
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
+      <title>Credit &amp; AR Operations Lead — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5508071008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5508071008</guid>
+      <description>Employer-board listing: Anthropic | Location: New York City, NY; San Francisco, CA; Seattle, WA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
   </channel>
 </rss>
