@@ -6,7 +6,7 @@
     <description>International IT and non-IT career discovery sourced from employer job boards. Listings are not guaranteed open; verify location, requirements and eligibility on the employer's official source.</description>
     <language>en</language>
     <atom:link href="https://roleglobe-jobs.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 05:41:37 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:23:43 GMT</lastBuildDate>
     <item>
       <title>Account Executive, Corporate — Airtable</title>
       <link>https://job-boards.greenhouse.io/airtable/jobs/8403107002</link>
@@ -113,12 +113,6 @@
       <title>Account Executive, Startups — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5400138008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5400138008</guid>
-      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Accounting Analytics &amp; BI Engineer — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5471539008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5471539008</guid>
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
@@ -905,6 +899,12 @@
       <title>Corporate Development, Deal Lead — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5459016008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5459016008</guid>
+      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
+      <title>Corporate Finance &amp; Strategy, Applied Research — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5506181008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5506181008</guid>
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
   </channel>
