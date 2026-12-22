@@ -6,7 +6,7 @@
     <description>International IT and non-IT career discovery sourced from employer job boards. Listings are not guaranteed open; verify location, requirements and eligibility on the employer's official source.</description>
     <language>en</language>
     <atom:link href="https://roleglobe-jobs.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 21 Dec 2026 15:23:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:36:39 GMT</lastBuildDate>
     <item>
       <title>Account Executive, Corporate — Airtable</title>
       <link>https://job-boards.greenhouse.io/airtable/jobs/8403107002</link>
@@ -332,6 +332,12 @@
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Seattle, WA | Country: United States | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
+      <title>Applied AI Architect, Healthcare &amp; Life Sciences — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5345085008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5345085008</guid>
+      <description>Employer-board listing: Anthropic | Location: Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC | Country: United States | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
       <title>Applied AI Architect, Industries — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/4461444008</link>
       <guid isPermaLink="false">greenhouse:anthropic:4461444008</guid>
@@ -410,7 +416,7 @@
       <description>Employer-board listing: Anthropic | Location: Washington, DC | Country: United States | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
-      <title>Applied AI Architect, Public Sector (Federal Civilan) — Anthropic</title>
+      <title>Applied AI Architect, Public Sector (Federal Civilian) — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5455627008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5455627008</guid>
       <description>Employer-board listing: Anthropic | Location: New York City, NY; San Francisco, CA; Washington, DC | Country: United States | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
@@ -420,6 +426,12 @@
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5460211008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5460211008</guid>
       <description>Employer-board listing: Anthropic | Location: Boston, MA; New York City, NY; Remote-Friendly, United States; San Francisco, CA; Seattle, WA; Washington, DC | Country: United States | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
+      <title>Applied AI Architect, Public Sector (National Laboratories) — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5515594008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5515594008</guid>
+      <description>Employer-board listing: Anthropic | Location: New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | Country: United States | Career field: IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
       <title>Applied AI Architect, Public Sector (State &amp; Local Government) — Anthropic</title>
@@ -800,6 +812,12 @@
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
+      <title>Community Platform &amp; Analytics Architect — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5517700008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5517700008</guid>
+      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
       <title>Compute &amp; Infrastructure Counsel, Networks &amp; Datacenter Operations — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5501579008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5501579008</guid>
@@ -878,34 +896,16 @@
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | Seattle, WA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
     <item>
+      <title>Corporate Compliance Officer — Anthropic</title>
+      <link>https://job-boards.greenhouse.io/anthropic/jobs/5515236008</link>
+      <guid isPermaLink="false">greenhouse:anthropic:5515236008</guid>
+      <description>Employer-board listing: Anthropic | Location: New York City, NY; San Francisco, CA; Washington, DC | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
+    </item>
+    <item>
       <title>Corporate Counsel, Global Entity Management — Anthropic</title>
       <link>https://job-boards.greenhouse.io/anthropic/jobs/5511966008</link>
       <guid isPermaLink="false">greenhouse:anthropic:5511966008</guid>
       <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Corporate Counsel, Public Reporting — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5462511008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5462511008</guid>
-      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | New York City, NY | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Corporate Development Lead, Life Sciences — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5358110008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5358110008</guid>
-      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Corporate Development, Deal Lead — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5459016008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5459016008</guid>
-      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
-    </item>
-    <item>
-      <title>Corporate Finance &amp; Strategy, Applied Research — Anthropic</title>
-      <link>https://job-boards.greenhouse.io/anthropic/jobs/5506181008</link>
-      <guid isPermaLink="false">greenhouse:anthropic:5506181008</guid>
-      <description>Employer-board listing: Anthropic | Location: San Francisco, CA | Country: United States | Career field: Non-IT. RoleGlobe has not independently confirmed current availability, work authorization or sponsorship. Check the employer source.</description>
     </item>
   </channel>
 </rss>
